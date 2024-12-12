@@ -7,6 +7,7 @@ This page provides an overview of the core syntax of the JMPL language.
 - [Operators](#operators)
 - [Control Flow](#control-flow)
 - [Functions](#functions)
+- [Mathematical Constructs](#mathematical-constructs)
 
 ---
 
@@ -43,7 +44,7 @@ out "Hello, world!";
 
 ## Variables
 Variables are dynamically typed (for now!) and are initialised with the `let` keyword.
-As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variables can be use letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
+As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
 
 ```
 let x = 5;
@@ -124,7 +125,7 @@ if <condition> then (
 The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
 
 ### While loops
-While are declared with the `while` keyword. The `do` keyword must follow the condition of an while loop.
+While loops are declared with the `while` keyword. The `do` keyword must follow the condition of an while loop.
 The syntax for a while loop is:
 
 ```
@@ -140,3 +141,22 @@ while <condition> do (
 
 ## Functions
 WIP
+
+## Mathematical Constructs
+JMPL includes several in-built functions for mathematical constructs.
+
+### Summation
+The summation expression allows for the calculation of the sum of series without the need for loops. It is an adaptation of sigma notation. To declare a summation expression you use the keyword `Sum` or `∑` (U+2211). The summation expression has the syntax:
+
+```
+Sum(<upper bound expression>; <lower bound expression>) <summand expression>;
+```
+
+Unlike other statements, summation requires parentheses around its parameters. The upper bound expression must return an integer value whilst the lower bound must a declaration or assignment which references a variable with an integer value. The summand expression can be any numerical or string expression that can be added or concatenated.
+
+```
+// Examples
+out Sum(5; let i = 1) i; // 15
+out ∑(5; let i = 1) i; // 15
+```
+
