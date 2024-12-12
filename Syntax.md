@@ -114,6 +114,20 @@ if <condition> then (
 
 The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
 
+### While loops
+While are declared with the `while` keyword. The `do` keyword must follow the condition of an while loop.
+The syntax for a while loop is:
+
+```
+// Simple while loop
+while <condition> do <statement>;
+
+// Block while loop
+while <condition> do (
+    <statement 1>;
+    <statement 2>;
+)
+```
 
 ## Functions
 WIP
