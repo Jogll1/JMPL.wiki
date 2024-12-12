@@ -140,7 +140,17 @@ while <condition> do (
 ```
 
 ## Functions
-WIP
+Functions are declared using the `func` keyword. Functions require parentheses to follow the function identifier. Parameters can be defined inbetween the parentheses and seperarated by commas. There is no need for the `let` keyword when defining parameters. A `=` must follow the parentheses before the body of the function is defined. The syntax for defining functions looks like this:
+
+```
+// One-line function
+func f(x) = out x;
+
+// Block function
+func f(x, y) = (
+    out x + y;
+)
+```
 
 ## Mathematical Constructs
 JMPL includes several built-in functions for mathematical constructs.
