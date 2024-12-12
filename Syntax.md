@@ -147,9 +147,13 @@ Functions are declared using the `func` keyword. Functions require parentheses t
 func f(x) = out x;
 
 // Block function
-func f(x, y) = (
+func g(x, y) = (
     out x + y;
 )
+
+// Calling the function
+f(5); // 5
+g(1, 2); // 3
 ```
 
 ## Mathematical Constructs
