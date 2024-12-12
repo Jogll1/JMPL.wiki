@@ -69,7 +69,7 @@ The logical operators are (in order of precedence from highest to lowest):
 
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
-| `not`    | `¬` (Unicode U+00AC) | Negates the boolean value. | `not p` |
+| `not`    | `¬` (Unicode U+00AC) | Negates the boolean value of an expression. | `not p` |
 | `and`    | `∧` (Unicode U+2227) | Returns `true` if both operands are `true`. | `a > 0 and b > 0` |
 | `or`     | `∨` (Unicode U+2228) | Returns `true` if at least one operand is `true`. | `a > 0 or b > 0` |
 
