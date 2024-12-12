@@ -75,7 +75,6 @@ The logical operators are (in order of precedence from highest to lowest):
 
 ### Relational operators
 Relational operators are used to compare two values and return a boolean result. The mathematical symbol that represents each operator can also be used in place of the keyword if applicable.
-The logical operators are (in order of precedence from highest to lowest):
 
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
@@ -85,6 +84,16 @@ The logical operators are (in order of precedence from highest to lowest):
 | `>`      | n/a                  | Checks if the left value is greater than the right. | `a > 0` |
 | `<=`     | `≤` (Unicode U+2264) | Checks if the left value is less than or equal to the right. | `a <= 0` |
 | `>=`     | `≥` (Unicode U+2265) | Checks if the left value is greater than or equal to the right. | `a >= 0` |
+
+### Arithmetic operators
+Arithmetic operators are used to perform basic mathematical operations. 
+
+| Operator | Description       | Example  |
+|----------|-------------------|----------|
+| `+`      | Adds the two operands. Can be used to concatenate strings | `a + b` |
+| `-`      | Subtracts the right operand from the left. | `a - b` |
+| `*`      | Multiplies two operands. | `a * b` |
+| `/`      | Divides the left operand by the right. | `a  / b` |
 
 ## Control Flow
 ### If statements
