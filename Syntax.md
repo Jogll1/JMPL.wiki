@@ -91,5 +91,15 @@ if <condition> then (
 
 The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
 
+## Operators
+### Logical operators
+Logical operators are used to combine or modify boolean expressions. The mathematical symbol that represents each operator can also be used.
+The logical operators are (in order of precedence from highest to lowest:
+
+| Operator | Mathematical symbol  | Description       | Example  |
+|----------|----------------------|-------------------|----------|
+| `and`    | `∧` (Unicode U+2227) | Returns `true` if both operands are `true`. |
+| `or      | `∨` (Unicode U+2228) | Returns `true` if at least one operand is `true`. |
+
 ## Functions
 WIP
