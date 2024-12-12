@@ -143,7 +143,7 @@ while <condition> do (
 WIP
 
 ## Mathematical Constructs
-JMPL includes several in-built functions for mathematical constructs.
+JMPL includes several built-in functions for mathematical constructs.
 
 ### Summation
 The summation expression allows for the calculation of the sum of series without the need for loops. It is an adaptation of sigma notation. To declare a summation expression you use the keyword `Sum` or `∑` (U+2211). The summation expression has the syntax:
