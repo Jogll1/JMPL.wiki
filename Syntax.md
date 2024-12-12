@@ -1,5 +1,3 @@
-# Syntax
-
 This page provides an overview of the core syntax of the JMPL language.
 
 
