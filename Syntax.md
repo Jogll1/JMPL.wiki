@@ -152,8 +152,8 @@ func g(x, y) = (
 )
 
 // Calling the function
-f(5); // 5
-g(1, 2); // 3
+f(5);
+g(1, 2); 
 ```
 
 ## Mathematical Constructs
