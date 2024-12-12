@@ -4,3 +4,4 @@ Welcome to the JMPL wiki!
 - [[Syntax]]
 - [[Features]]
 - [[Examples]]
+- [[Style Guide]]
