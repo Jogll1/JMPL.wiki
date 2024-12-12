@@ -45,7 +45,7 @@ out "Hello, world!";
 
 ## Variables
 Variables are dynamically typed (for now!) and are initialised with the `let` keyword.
-As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variables can be use letters from the Latin script(A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
+As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variables can be use letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
 
 ```
 let x = 5;
