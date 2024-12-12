@@ -6,6 +6,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ## Contents
 - [Basic Syntax](#basic-syntax)
 - [Variables](#variables)
+- [Operators](#operators)
 - [Control Flow](#control-flow)
 - [Functions](#functions)
 
@@ -63,6 +64,17 @@ x := 7;
 out x; // 7
 ```
 
+## Operators
+### Logical operators
+Logical operators are used to combine or modify boolean expressions. The mathematical symbol that represents each operator can also be used.
+The logical operators are (in order of precedence from highest to lowest):
+
+| Operator | Mathematical symbol  | Description       | Example  |
+|----------|----------------------|-------------------|----------|
+| `not`    | `¬` (Unicode U+00AC) | Negates the boolean value. | `not p` |
+| `and`    | `∧` (Unicode U+2227) | Returns `true` if both operands are `true`. | `a > 0 and b > 0` |
+| `or      | `∨` (Unicode U+2228) | Returns `true` if at least one operand is `true`. | `a > 0 or b > 0` |
+
 ## Control Flow
 ### If statements
 If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. All conditions can be put inside parentheses but this is optional.
@@ -91,15 +103,6 @@ if <condition> then (
 
 The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
 
-## Operators
-### Logical operators
-Logical operators are used to combine or modify boolean expressions. The mathematical symbol that represents each operator can also be used.
-The logical operators are (in order of precedence from highest to lowest:
-
-| Operator | Mathematical symbol  | Description       | Example  |
-|----------|----------------------|-------------------|----------|
-| `and`    | `∧` (Unicode U+2227) | Returns `true` if both operands are `true`. |
-| `or      | `∨` (Unicode U+2228) | Returns `true` if at least one operand is `true`. |
 
 ## Functions
 WIP
