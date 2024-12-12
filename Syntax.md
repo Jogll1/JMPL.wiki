@@ -44,7 +44,7 @@ out "Hello, world!";
 
 ## Variables
 Variables are dynamically typed (for now!) and are initialised with the `let` keyword.
-As data types are dynamic, there are currently only double, boolean, and string types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`.
+As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`.
 
 ```
 let x = 5;
@@ -89,7 +89,7 @@ if <condition> then (
 )
 ```
 
-The condition can be any expression as all expressions have a boolean value.
+The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
 
 ## Functions
 WIP
