@@ -90,7 +90,7 @@ The logical operators are (in order of precedence from highest to lowest):
 
 ## Control Flow
 ### If statements
-If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. All conditions can be put inside parentheses but this is optional.
+If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. Conditions can be put inside parentheses to help with readability and the order epxressions are evaluated.
 The syntax for an if statements is:
 
 ```
