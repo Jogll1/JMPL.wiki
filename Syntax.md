@@ -94,7 +94,7 @@ Arithmetic operators are used to perform basic mathematical operations.
 | `+`      | Adds the two operands. Can be used to concatenate strings | `a + b` |
 | `-`      | Subtracts the right operand from the left. | `a - b` |
 | `*`      | Multiplies two operands. | `a * b` |
-| `/`      | Divides the left operand by the right. | `a  / b` |
+| `/`      | Divides the left operand by the right. | `a / b` |
 
 ## Control Flow
 ### If statements
