@@ -12,7 +12,84 @@ This page provides an overview of the core syntax of the JMPL language.
 ---
 
 ## Basic Syntax
-```[JMPL]
+### Comments
+```
 // This is a comment
+
 /* This is a
    multiline comment */
+```
+
+### Statements
+All statements end with a `;`.
+
+Block statements can be initialised with parentheses. This creates a new scope.
+
+```
+(
+    // This is a block statement
+    let x = 5;
+    out x; // 5
+)
+
+out x; // Error!
+```
+
+### Output
+The `out` keyword prints an expression to the console.
+
+```
+out "Hello, world!";
+```
+
+## Variables
+Variables are dynamically typed (for now!) and are initialised with the `let` keyword.
+As data types are dynamic, there are currently only double, boolean, and string types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`.
+
+```
+let x = 5;
+let y = 1.2;
+let p = true;
+let s = "Hi";
+```
+
+Variables can be reassigned with `:=`.
+
+```
+let x = 5;
+out x; // 5
+
+x := 7;
+out x; // 7
+```
+
+## Control Flow
+### If statements
+If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. All conditions can be put inside parentheses but this is optional.
+The syntax for an if statements is:
+
+```
+// Simple if-then
+if <condition> then <statement>;
+
+// Block if-then
+if <condition> then (
+    <statement 1>;
+    <statement 2>;
+)
+
+// If-then-else statement
+if <condition> then <statement 1>; else <statement 2>;
+
+if <condition> then (
+    <statement 1>;
+    <statement 2>;
+) else (
+    <statement 3>;
+)
+```
+
+The condition can be any expression as all expressions have a boolean value.
+
+## Functions
+WIP
