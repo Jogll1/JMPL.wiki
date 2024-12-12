@@ -149,14 +149,14 @@ JMPL includes several built-in functions for mathematical constructs.
 The summation expression allows for the calculation of the sum of a series without the need for loops. It is an adaptation of sigma notation. To declare a summation expression you use the keyword `Sum` or `∑` (U+2211). The summation expression has the syntax:
 
 ```
-Sum(<upper bound expression>; <lower bound expression>) <summand expression>;
+Sum(<upper bound expression>, <lower bound expression>) <summand expression>;
 ```
 
 Unlike other statements, summation requires parentheses around its parameters. The upper bound expression must return an integer value whilst the lower bound must a declaration or assignment which references a variable with an integer value. The summand expression can be any numerical or string expression that can be added or concatenated.
 
 ```
 // Examples
-out Sum(5; let i = 1) i; // 15
-out ∑(5; let i = 1) i; // 15
+out Sum(5, let i = 1) i; // 15
+out ∑(5, let i = 1) i; // 15
 ```
 
