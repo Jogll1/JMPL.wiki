@@ -157,7 +157,25 @@ g(1, 2);
 ```
 
 ### Returning a value
-Functions can return values either explicitly or implicitly. 
+Functions can return values either explicitly or implicitly. To return a value explicitly, the `return` keyword is used, otherwise, if the last statement of a function is an expression statement, it will be returned. If no value is given to return, the function will always return `null`.
+
+```
+// Explicit return
+func f(x) = (
+    return x * x;
+)
+
+// Implicit return
+func g(x) = (
+    x * x * x;
+)
+
+func h(x) = 2 * x;
+
+out f(3); // 9
+out g(4); // 64
+out h(5); // 10
+```
 
 ## Mathematical Constructs
 JMPL includes several built-in functions for mathematical constructs.
