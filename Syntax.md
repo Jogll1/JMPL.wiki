@@ -172,6 +172,7 @@ func g(x) = (
 
 func h(x) = 2 * x;
 
+// Calling the function
 out f(3); // 9
 out g(4); // 64
 out h(5); // 10
