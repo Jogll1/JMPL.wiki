@@ -156,6 +156,9 @@ f(5);
 g(1, 2); 
 ```
 
+### Returning a value
+Functions can return values either explicitly or implicitly. 
+
 ## Mathematical Constructs
 JMPL includes several built-in functions for mathematical constructs.
 
