@@ -204,7 +204,7 @@ The summation expression allows for the calculation of the sum of a series witho
 Sum(<upper bound expression>, <lower bound expression>) <summand expression>;
 ```
 
-Unlike other statements, summation requires parentheses around its parameters. The upper bound expression must return an integer value whilst the lower bound must a declaration or assignment which references a variable with an integer value. The summand expression can be any numerical or string expression that can be added or concatenated.
+Unlike other statements, summation requires parentheses around its parameters. The upper bound expression must evaluate to an integer value whilst the lower bound must be a declaration or assignment which references a variable with an integer value. The summand expression can be any numerical or string expression that can be added or concatenated.
 
 ```
 // Examples
