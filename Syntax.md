@@ -179,7 +179,7 @@ out g(4); // 64
 out h(5); // 10
 ```
 
-Functions that return a value can be composed or stored as a value.
+Functions that return a value can be composed or stored as a variable.
 
 ```
 func f(x) = x * x;
