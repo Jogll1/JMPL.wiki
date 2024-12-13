@@ -178,6 +178,21 @@ out g(4); // 64
 out h(5); // 10
 ```
 
+Functions that return a value can be composed or stored as a value.
+
+```
+func f(x) = x * x;
+func g(x) = 2 * x;
+
+let a = f(5);
+out a; // 25
+
+let b = f(g(5));
+let c = g(f(5));
+out b; // 100
+out c; // 50
+```
+
 ## Mathematical Constructs
 JMPL includes several built-in functions for mathematical constructs.
 
