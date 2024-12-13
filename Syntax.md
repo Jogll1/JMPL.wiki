@@ -95,7 +95,7 @@ Arithmetic operators are used to perform basic mathematical operations.
 | `-`      | Subtracts the right operand from the left. | `a - b` |
 | `*`      | Multiplies two operands. | `a * b` |
 | `/`      | Divides the left operand by the right. | `a / b` |
-| `^`      | Rasises the left operand to the power of the right. | `a^b` |
+| `^`      | Raises the left operand to the power of the right. | `a^b` |
 
 ## Control Flow
 ### If statements
