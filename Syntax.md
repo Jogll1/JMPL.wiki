@@ -38,7 +38,7 @@ out x; // Error!
 ### Output
 The `out` keyword prints an expression to the console.
 
-```JavaScript
+```TypeScript
 out "Hello, world!";
 ```
 
