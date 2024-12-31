@@ -23,6 +23,5 @@ let room_width = 7.5;
 
 ```JavaScript
 func f(x) = x^2;
-
 func room_area(x, y) = x * y;
 ```
