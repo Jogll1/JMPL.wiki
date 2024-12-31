@@ -11,7 +11,7 @@ This is one of the most importent rules for consistency.
 
 **File Names** should be in `lower_snake_case` with the file extension `.jmpl`.
 
-**Variables** should be in `lower_snake_case` if one word is does not describe the variable sufficiently. Greek letters are also available for use as variable identifiers.
+**Variables** should be in `lower_snake_case` if one word does not describe the variable sufficiently. Greek letters are also available for use as variable identifiers.
 
 ```JavaScript
 let x = 5;
@@ -19,7 +19,7 @@ let π = 3.14;
 let room_width = 7.5;
 ```
 
-**Functions** should be in `lower_snake_case` if one word is does not describe the function sufficiently.
+**Functions** should be in `lower_snake_case` if one word does not describe the function sufficiently.
 
 ```JavaScript
 func f(x) = x^2;
