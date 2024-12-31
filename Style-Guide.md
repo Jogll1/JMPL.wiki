@@ -7,7 +7,7 @@ This page provides an overview of the recommended styling for the JMPL language.
 ---
 
 ## Naming
-This is one of the most importent rules for consistency. It will help distinguish between variables, functions, etc., and keep in accordance with the mathematical language.
+This is one of the most importent rules for consistency.
 
 **File Names** should be in `lower_snake_case` with the file extension `.jmpl`.
 
@@ -17,4 +17,12 @@ This is one of the most importent rules for consistency. It will help distinguis
 let x = 5;
 let π = 3.14;
 let room_width = 7.5;
+```
+
+**Functions** should be in `lower_snake_case` if one word is does not describe the function sufficiently.
+
+```JavaScript
+func f(x) = x^2;
+
+func room_area(x, y) = x * y;
 ```
