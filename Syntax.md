@@ -13,7 +13,7 @@ This page provides an overview of the core syntax of the JMPL language.
 
 ## Basic Syntax
 ### Comments
-```
+```JavaScript
 // This is a comment
 
 /* This is a
@@ -25,7 +25,7 @@ All statements end with a `;`.
 
 Block statements can be initialised with parentheses. This creates a new scope.
 
-```
+```JavaScript
 (
     // This is a block statement
     let x = 5;
@@ -38,7 +38,7 @@ out x; // Error!
 ### Output
 The `out` keyword prints an expression to the console.
 
-```
+```JavaScript
 out "Hello, world!";
 ```
 
@@ -46,7 +46,7 @@ out "Hello, world!";
 Variables are dynamically typed (for now!) and are initialised with the `let` keyword.
 As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
 
-```
+```JavaScript
 let x = 5;
 let π = 3.14;
 let p = true;
@@ -55,7 +55,7 @@ let s = "Hi";
 
 Variables can be reassigned with `:=`.
 
-```
+```JavaScript
 let x = 5;
 out x; // 5
 
@@ -143,7 +143,7 @@ while <condition> do (
 ## Functions
 Functions are declared using the `func` keyword. Functions require parentheses to follow the function identifier. Parameters can be defined inbetween the parentheses and seperarated by commas. There is no need for the `let` keyword when defining parameters. A `=` must follow the parentheses before the body of the function is defined. The syntax for defining functions looks like this:
 
-```
+```JavaScript
 // One-line function
 func f(x) = out x;
 
@@ -160,7 +160,7 @@ g(1, 2);
 ### Returning a value
 Functions can return values either explicitly or implicitly. To return a value explicitly, the `return` keyword is used, otherwise, if the last statement of a function is an expression statement, it will be returned. If no value is given to return, the function will always return `null`.
 
-```
+```JavaScript
 // Explicit return
 func f(x) = (
     return x * x;
@@ -181,7 +181,7 @@ out h(5); // 10
 
 Functions that return a value can be composed or stored as a variable.
 
-```
+```JavaScript
 func f(x) = x * x;
 func g(x) = 2 * x;
 
