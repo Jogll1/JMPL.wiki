@@ -9,4 +9,12 @@ This page provides an overview of the recommended styling for the JMPL language.
 ## Naming
 This is one of the most importent rules for consistency. It will help distinguish between variables, functions, etc., and keep in accordance with the mathematical language.
 
-**File Names** file names should be in `snake_case` with the file extension `.jmpl`.
+**File Names** should be in `lower_snake_case` with the file extension `.jmpl`.
+
+**Variables** should be in `lower_snake_case` if one word is does not describe the variable sufficiently. Greek letters are also available for use as variable identifiers.
+
+```
+let x = 5;
+let π = 3.14;
+let room_with = 7.5;
+```
