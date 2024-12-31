@@ -13,8 +13,8 @@ This is one of the most importent rules for consistency. It will help distinguis
 
 **Variables** should be in `lower_snake_case` if one word is does not describe the variable sufficiently. Greek letters are also available for use as variable identifiers.
 
-```
+```JavaScript
 let x = 5;
 let π = 3.14;
-let room_with = 7.5;
+let room_width = 7.5;
 ```
