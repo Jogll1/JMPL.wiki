@@ -26,11 +26,11 @@ All statements end with a `;`.
 Block statements can be initialised with parentheses. This creates a new scope.
 
 ```JavaScript
-(
+{
     // This is a block statement
     let x = 5;
     out x; // 5
-)
+}
 
 out x; // Error!
 ```
@@ -107,20 +107,20 @@ The syntax for an if statements is:
 if <condition> then <statement>;
 
 // Block if-then
-if <condition> then (
+if <condition> then {
     <statement 1>;
     <statement 2>;
-)
+}
 
 // If-then-else statement
 if <condition> then <statement 1>; else <statement 2>;
 
-if <condition> then (
+if <condition> then {
     <statement 1>;
     <statement 2>;
-) else (
+} else {
     <statement 3>;
-)
+}
 ```
 
 The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
@@ -134,10 +134,10 @@ The syntax for a while loop is:
 while <condition> do <statement>;
 
 // Block while loop
-while <condition> do (
+while <condition> do {
     <statement 1>;
     <statement 2>;
-)
+}
 ```
 
 ## Functions
@@ -148,9 +148,9 @@ Functions are declared using the `func` keyword. Functions require parentheses t
 func f(x) = out x;
 
 // Block function
-func g(x, y) = (
+func g(x, y) = {
     out x + y;
-)
+}
 
 // Calling the function
 f(5);
@@ -162,14 +162,14 @@ Functions can return values either explicitly or implicitly. To return a value e
 
 ```JavaScript
 // Explicit return
-func f(x) = (
+func f(x) = {
     return x * x;
-)
+}
 
 // Implicit return
-func g(x) = (
+func g(x) = {
     x * x * x;
-)
+}
 
 func h(x) = 2 * x;
 
