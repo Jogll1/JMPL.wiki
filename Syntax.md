@@ -158,7 +158,7 @@ g(1, 2);
 ```
 
 ### Returning a value
-Functions can return values either explicitly or implicitly. To return a value explicitly, the `return` keyword is used, otherwise, if the last statement of a function is an expression statement, it will be returned. If no value is given to return, the function will always return `null`.
+Functions can return values either explicitly or implicitly. To return a value explicitly, the `return` keyword is used, otherwise, the last expression statement is returned implicitly. If no value is given to return, the function will always return `null`.
 
 ```JavaScript
 // Explicit return
