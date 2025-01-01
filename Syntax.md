@@ -168,7 +168,8 @@ func f(x) = {
 
 // Implicit return
 func g(x) = {
-    x * x * x;
+    let y = x * x * x;
+    y;
 }
 
 func h(x) = 2 * x;
