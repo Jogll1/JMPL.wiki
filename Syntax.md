@@ -103,10 +103,10 @@ If statements are declared with the `if` keyword. The `then` keyword must follow
 The syntax for an if statements is:
 
 ```
-// Simple if-then
+// Simple if-then statement
 if <condition> then <statement>;
 
-// Block if-then
+// Block if-then statement
 if <condition> then {
     <statement 1>;
     <statement 2>;
