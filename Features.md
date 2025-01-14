@@ -5,24 +5,24 @@ This page provides an overview of the features of JMPL including native function
 - [Mathematical Functions](#mathematical-functions)
 
 ## General Purpose
-# clock()
+### clock()
 Returns the time the program has been running in seconds.
 
 ## Mathematical Functions
-# arcsin(x)
+### arcsin(x)
 Returns the inverse sine of x given x is in radians.
 
-# arccos(x)
+### arccos(x)
 Returns the inverse cosine of x given x is in radians.
 
-# arctan(x)
+### arctan(x)
 Returns the inverse tangent of x given x is in radians.
 
-# sin(x)
+### sin(x)
 Returns the sine of x given x is in radians.
 
-# cos(x)
+### cos(x)
 Returns the cosine of x given x is in radians.
 
-# tan(x)
+### tan(x)
 Returns the tangent of x given x is in radians.
