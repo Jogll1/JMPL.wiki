@@ -195,27 +195,3 @@ let c = g(f(5));
 out b; // 100
 out c; // 50
 ```
-
-## Mathematical Constructs
-JMPL includes several built-in functions for mathematical constructs.
-
-### Summation
-The summation expression allows for the calculation of the sum of a series without the need for loops. It is an adaptation of sigma notation. To declare a summation expression you use the keyword `Sum` or `∑` (U+2211). The summation expression has the syntax:
-
-```
-Sum(<upper bound expression>, <lower bound expression>) <summand expression>;
-```
-
-Unlike other statements, summation requires parentheses around its parameters. The upper bound expression must evaluate to an integer value whilst the lower bound must be a declaration or assignment which references a variable with an integer value. Unlike normal declarations, the `let` keyword is not used if declaring a variable in the lower bound expression. The upper bound expression must be greater than or equal to the lower bound.
-
-The summand expression can be any numerical or string expression that can be added or concatenated.
-
-```JavaScript
-// Examples
-out Sum(5, i = 1) i; // 15
-out ∑(5, i = 1) i; // 15
-
-let j;
-out ∑(5, j := 1) j; // 15
-```
-
