@@ -21,25 +21,25 @@ This page provides an overview of the core syntax of the JMPL language.
 ```
 
 ### Statements
-All statements end with a `;`.
+There should be one statement per line. Statements can be ended with a ';' but this is not needed.
 
 Block statements can be initialised with parentheses. This creates a new scope.
 
 ```JavaScript
 {
     // This is a block statement
-    let x = 5;
-    out x; // 5
+    let x = 5
+    out x // 5
 }
 
-out x; // Error!
+out x // Error!
 ```
 
 ### Output
 The `out` keyword prints an expression to the console.
 
 ```TypeScript
-out "Hello, world!";
+out "Hello, world!"
 ```
 
 ## Variables
@@ -47,20 +47,20 @@ Variables are dynamically typed (for now!) and are initialised with the `let` ke
 As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
 
 ```JavaScript
-let x = 5;
-let π = 3.14;
-let p = true;
-let s = "Hi";
+let x = 5
+let π = 3.14
+let p = true
+let s = "Hi"
 ```
 
 Variables can be reassigned with `:=`.
 
 ```JavaScript
-let x = 5;
-out x; // 5
+let x = 5
+out x // 5
 
-x := 7;
-out x; // 7
+x := 7
+out x // 7
 ```
 
 ## Operators
@@ -105,22 +105,22 @@ The syntax for an if statements is:
 
 ```
 // Simple if-then statement
-if <condition> then <statement>;
+if <condition> then <statement>
 
 // Block if-then statement
 if <condition> then {
-    <statement 1>;
-    <statement 2>;
+    <statement 1>
+    <statement 2>
 }
 
 // If-then-else statement
-if <condition> then <statement 1>; else <statement 2>;
+if <condition> then <statement 1> else <statement 2>
 
 if <condition> then {
-    <statement 1>;
-    <statement 2>;
+    <statement 1>
+    <statement 2>
 } else {
-    <statement 3>;
+    <statement 3>
 }
 ```
 
@@ -132,12 +132,12 @@ The syntax for a while loop is:
 
 ```
 // Simple while loop
-while <condition> do <statement>;
+while <condition> do <statement>
 
 // Block while loop
 while <condition> do {
-    <statement 1>;
-    <statement 2>;
+    <statement 1>
+    <statement 2>
 }
 ```
 
@@ -146,16 +146,16 @@ Functions are declared using the `func` keyword. Functions require parentheses t
 
 ```JavaScript
 // One-line function
-func f(x) = out x;
+func f(x) = out x
 
 // Block function
 func g(x, y) = {
-    out x + y;
+    out x + y
 }
 
 // Calling the function
-f(5);
-g(1, 2); 
+f(5)
+g(1, 2)
 ```
 
 ### Returning a value
@@ -164,34 +164,34 @@ Functions can return values either explicitly or implicitly. To return a value e
 ```JavaScript
 // Explicit return
 func f(x) = {
-    return x * x;
+    return x * x
 }
 
 // Implicit return
 func g(x) = {
-    let y = x * x * x;
-    y;
+    let y = x * x * x
+    y
 }
 
-func h(x) = 2 * x;
+func h(x) = 2 * x
 
 // Calling the function
-out f(3); // 9
-out g(4); // 64
-out h(5); // 10
+out f(3) // 9
+out g(4) // 64
+out h(5) // 10
 ```
 
 Functions that return a value can be composed or stored as a variable.
 
 ```JavaScript
-func f(x) = x * x;
-func g(x) = 2 * x;
+func f(x) = x * x
+func g(x) = 2 * x
 
-let a = f(5);
-out a; // 25
+let a = f(5)
+out a // 25
 
-let b = f(g(5));
-let c = g(f(5));
-out b; // 100
-out c; // 50
+let b = f(g(5))
+let c = g(f(5))
+out b // 100
+out c // 50
 ```
