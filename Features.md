@@ -1,4 +1,4 @@
-This page provides an overview of the features of JMPL including native functions.
+This page provides an overview of the features of JMPL and its standard library (natives).
 
 ## Contents
 - [General Purpose](#general-purpose)
@@ -12,9 +12,12 @@ This page provides an overview of the features of JMPL including native function
 ## Mathematical Functions
 | Function | Description |
 |----------|-------------|
+| pi() | Returns an approximation of pi (3.14159265358979323846). |
 | arcsin(x) | Returns the inverse sine of x given x is in radians. |
 | arccos(x) | Returns the inverse cosine of x given x is in radians. |
 | arctan(x) | Returns the inverse tangent of x given x is in radians. |
 | sin(x) | Returns the sine of x given x is in radians. |
 | cos(x) | Returns the cosine of x given x is in radians. |
 | tan(x) | Returns the tangent of x given x is in radians. |
+| max(x, y) | Returns the maximum of x and y. |
+| min(x, y) | Returns the minimum of x and y. |
