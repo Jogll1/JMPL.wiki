@@ -23,7 +23,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ### Statements
 Statements should be separated by a `;` or `\n` (newline). Statements can end with a `;` to fit multiple on the same line but this is not recommended.
 
-Block statements can be initialised with parentheses. This creates a new scope.
+Block statements can be initialised with curly brackets. This creates a new scope.
 
 ```JavaScript
 {
@@ -100,7 +100,7 @@ Arithmetic operators are used to perform basic mathematical operations.
 
 ## Control Flow
 ### If statements
-If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. Conditions can be put inside parentheses to help with readability and the order epxressions are evaluated.
+If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. Conditions can be put inside parentheses to help with readability and the order expressions are evaluated.
 The syntax for an if statements is:
 
 ```
