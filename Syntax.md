@@ -21,7 +21,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ```
 
 ### Statements
-There should be one statement per line. Statements can be ended with a ';' but this is not needed.
+There should be one statement per line. Statements can end with a `;` to fit multiple on the same line but this is not needed.
 
 Block statements can be initialised with parentheses. This creates a new scope.
 
