@@ -21,7 +21,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ```
 
 ### Statements
-Statements should be separated by a `;` or `\n` (newline). Statements can end with a `;` to fit multiple on the same line but this is not needed.
+Statements should be separated by a `;` or `\n` (newline). Statements can end with a `;` to fit multiple on the same line but this is not recommended.
 
 Block statements can be initialised with parentheses. This creates a new scope.
 
