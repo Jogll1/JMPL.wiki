@@ -4,6 +4,8 @@ This page provides an overview of the features of JMPL and its standard library 
 - [General Purpose](#general-purpose)
 - [Mathematical Functions](#mathematical-functions)
 
+For any function that takes at least one argument, you can assume it will return null when given any wrong type arguments.
+
 ## General Purpose
 | Function | Description |
 |----------|-------------|
@@ -21,3 +23,5 @@ This page provides an overview of the features of JMPL and its standard library 
 | tan(x) | Returns the tangent of x given x is in radians. |
 | max(x, y) | Returns the maximum of x and y. |
 | min(x, y) | Returns the minimum of x and y. |
+| floor(x, y) | Returns the floor of x. |
+| ceil(x, y) | Returns the ceiling of x. |
