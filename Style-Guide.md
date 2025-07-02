@@ -16,15 +16,15 @@ This is one of the most importent rules for consistency.
 **Sets** should be start with an upper case letter and the rest in `lower_snake_case` if one word does not describe the set sufficiently.
 
 ```JavaScript
-let x = 5;
-let π = 3.14;
-let room_width = 7.5;
+let x = 5
+let π = 3.14
+let room_width = 7.5
 let S = {1, 2, 3}
 ```
 
 **Functions** should be in `lower_snake_case` if one word does not describe the function sufficiently.
 
 ```JavaScript
-func f(x) = x^2;
-func room_area(x, y) = x * y;
+func f(x) = x^2
+func room_area(x, y) = x * y
 ```
