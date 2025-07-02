@@ -70,7 +70,7 @@ Relational operators are used to compare two values and return a boolean result.
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
 | `==`     | n/a                  | Checks if two values are equal. | `a == b` |
-| `¬=`     | `≠` (Unicode U+2260) | Checks if two values are not equal. | `a ¬= b` |
+| `/=`     | `≠` (Unicode U+2260) | Checks if two values are not equal. | `a /= b` |
 | `<`      | n/a                  | Checks if the left value is less than the right. | `a < b` |
 | `>`      | n/a                  | Checks if the left value is greater than the right. | `a > b` |
 | `<=`     | `≤` (Unicode U+2264) | Checks if the left value is less than or equal to the right. | `a <= b` |
