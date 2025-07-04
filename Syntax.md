@@ -180,7 +180,8 @@ func f(x) = out x
 
 // Block function
 func g(x, y) =
-    out x + y
+    let r = x + y
+    out r
 
 // Calling the function
 f(5)
@@ -193,13 +194,11 @@ Functions can return values either explicitly or implicitly. To return a value e
 ```JavaScript
 // Explicit return
 func f(x) =
-    return x * x
+    let r = x * x
+    return r
 
 // Implicit return
-func g(x) =
-    let y = x * x * x
-    y
-
+func g(x) = x * x
 func h(x) = 2 * x
 
 // Calling the function
