@@ -4,6 +4,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ## Contents
 - [Basic Syntax](#basic-syntax)
 - [Variables](#variables)
+- [Sets and Tuples](#sets-and-tuples)
 - [Operators](#operators)
 - [Control Flow](#control-flow)
 - [Functions](#functions)
@@ -53,16 +54,39 @@ x := 7
 out x // 7
 ```
 
+## Sets and Tuples
+Sets and tuples are the ways JMPL uses to store collections of objects. Sets and tuples are both first-clas meaning they can be stored as variables and used just as any other value would. Both structures can hold any reasonable number of any value, this includes: numbers, booleans, strings, functions, and nested sets and tuples.
+
+### Sets
+Sets are unordered collections of unique elements.
+Set literals are defined with braces (`{}`) and elements are spaced with commas.
+
+```JavaScript
+let S = {1, 2, 3, 4, 5}
+let T = {1, 2, {3, 4}}
+```
+
+### Tuples
+Tuples are ordered, immutable collections of elements.
+Tuple literals are defined with parentheses (`()`) and elements are spaced with commas.
+
+```JavaScript
+let a = (1, 2)
+let b = (0, "a")
+```
+
 ## Operators
+To closely follow mathematical syntax, JMPL uses UTF-8 encoding to recognise Unicode characters. This means operators without a designated key on standard keyboards can be used in place of their ASCII representations.
+
 ### Logical operators
 Logical operators are used to combine or modify boolean expressions. The mathematical symbol that represents each operator can also be used in place of the keyword.
 The logical operators are (in order of precedence from highest to lowest):
 
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
-| `not`    | `¬` (Unicode U+00AC) | Negates the boolean value of an expression. | `not p` |
-| `and`    | `∧` (Unicode U+2227) | Returns `true` if both operands are `true`. | `a > 0 and b > 0` |
-| `or`     | `∨` (Unicode U+2228) | Returns `true` if at least one operand is `true`. | `a > 0 or b > 0` |
+| `not`    | `¬` (Unicode U+00AC) | Negates the boolean value of an expression. | `¬p` |
+| `and`    | `∧` (Unicode U+2227) | Returns `true` if both operands are `true`. | `a > 0 ∧ b > 0` |
+| `or`     | `∨` (Unicode U+2228) | Returns `true` if at least one operand is `true`. | `a > 0 ∨ b > 0` |
 
 ### Relational operators
 Relational operators are used to compare two values and return a boolean result. The mathematical symbol that represents each operator can also be used in place of the keyword if applicable.
@@ -70,11 +94,11 @@ Relational operators are used to compare two values and return a boolean result.
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
 | `==`     | n/a                  | Checks if two values are equal. | `a == b` |
-| `/=`     | `≠` (Unicode U+2260) | Checks if two values are not equal. | `a /= b` |
+| `/=`     | `≠` (Unicode U+2260) | Checks if two values are not equal. | `a ≠ b` |
 | `<`      | n/a                  | Checks if the left value is less than the right. | `a < b` |
 | `>`      | n/a                  | Checks if the left value is greater than the right. | `a > b` |
-| `<=`     | `≤` (Unicode U+2264) | Checks if the left value is less than or equal to the right. | `a <= b` |
-| `>=`     | `≥` (Unicode U+2265) | Checks if the left value is greater than or equal to the right. | `a >= b` |
+| `<=`     | `≤` (Unicode U+2264) | Checks if the left value is less than or equal to the right. | `a ≤ b` |
+| `>=`     | `≥` (Unicode U+2265) | Checks if the left value is greater than or equal to the right. | `a ≥ b` |
 
 ### Arithmetic operators
 Arithmetic operators are used to perform basic mathematical operations. 
@@ -87,6 +111,25 @@ Arithmetic operators are used to perform basic mathematical operations.
 | `/`      | Divides the left operand by the right. | `a / b` |
 | `^`      | Raises the left operand to the power of the right. | `a^b` |
 | `%` or `mod`| Returns the remainder of a divided by b. | `a % b` |
+
+### Set operators
+Set operators are used to perform operations or queries on sets.
+| Operator    | Mathematical symbol  | Description       | Example  |
+|-------------|----------------------|-------------------|----------|
+| `intersect` | `∩` (Unicode U+2229) | Returns the intersection of two sets. | `A ∩ B` |
+| `union`     | `∪` (Unicode U+222A) | Returns the union of two sets. | `A ∪ B` |
+| `\`         | n/a                  | Returns the relative complement of two sets. | `A \ B` |
+| `subset`    | `⊂` (Unicode U+2282) | Checks if the left set is a proper subset (a non-equal subset) of the right. | `A ⊂ B` |
+| `subseteq`  | `⊆` (Unicode U+2286) | Checks if the left set is a subset of the right. | `A ⊆ B` |
+| `in`        | `∈` (Unicode U+2208) | Checks if the left value is a member of the righthand set. | `a ∈ S` |
+| `#`         | n/a                  | Returns the size of a set. | `#S` |
+
+The cardinality operator `#` can also be used to get the size of any measurable value.
+```
+out #"Hello" // 5
+out #(1, 2, 3) // 3
+out #(-3.5) // 3.5
+```
 
 ## Control Flow
 ### If statements
