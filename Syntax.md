@@ -75,6 +75,13 @@ let a = (1, 2)
 let b = (0, "a")
 ```
 
+Unlike sets, tuples can be indexed with subscript notation:
+```JavaScript
+let a = (1, 2)
+out a[0] // 1
+```
+Tuple values can not be reassigned.
+
 ## Operators
 To closely follow mathematical syntax, JMPL uses UTF-8 encoding to recognise Unicode characters. This means operators without a designated key on standard keyboards can be used in place of their ASCII representations.
 
