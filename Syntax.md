@@ -151,6 +151,7 @@ if <condition> then <statement>
 if <condition> then
     <statement 1>
     <statement 2>
+    ...
 
 // If-then-else statement
 if <condition> then <statement 1> else <statement 2>
@@ -158,8 +159,10 @@ if <condition> then <statement 1> else <statement 2>
 if <condition> then
     <statement 1>
     <statement 2>
+    ...
 else
     <statement 3>
+    ...
 ```
 
 The condition can be any expression as all expressions have a boolean value. All expressions return true unless they are equal to 0, null, or an empty string.
@@ -176,6 +179,25 @@ while <condition> do <statement>
 while <condition> do
     <statement 1>
     <statement 2>
+    ...
+```
+
+### For loops
+For loops are declared with the `for` keyword. For loops are exclusively used to iterate through the members of a set without ordering them. To create a `for` loop, a loop variable must be initialised as an arbitrary member of a set. An optional predicate can follow to restrict this member. The `do` keyword must follow the predicate or set.
+
+The syntax for a for loop is:
+```
+// For loop without a predicate
+for <variable> in <set> do <statement>
+
+// For loop with a predicate
+for <variable> in <set> | <predicate> do <statement>
+
+// Block for loop
+for <variable> in <set> | <predicate> do 
+    <statement 1>
+    <statement 2>
+    ...
 ```
 
 ## Functions
