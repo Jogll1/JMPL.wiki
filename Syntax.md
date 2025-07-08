@@ -66,6 +66,13 @@ let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
 
+Sets can also be constructed using the omission operator (`...`):
+```JavaScript
+out {1 ... 5} // {1, 2, 3, 4, 5}
+out {1, 3 ... 9} // {1, 3, 5, 7, 9}
+```
+
+
 ### Tuples
 Tuples are ordered, immutable collections of elements.
 Tuple literals are defined with parentheses (`()`) and elements are spaced with commas.
