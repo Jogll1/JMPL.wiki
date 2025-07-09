@@ -24,7 +24,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ### Statements
 Statements should be separated by a `;` or `\n` (newline). Statements can end with a `;` to fit multiple on the same line but this is not recommended.
 
-Block statements can be initialised with indentations. This creates a new scope. Statements in the same block must have the indent level counted in spaces. Tab characters are not allowed. Blocks can only be created in functions, or control statements.
+Block statements can be initialised with indentations. This creates a new scope. Statements in the same block must have the indent level counted in spaces. Tab characters are not allowed. Blocks can only be created in functions or control statements.
 
 ### Output
 The `out` keyword prints an expression to the console.
