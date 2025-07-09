@@ -55,7 +55,7 @@ out x // 7
 ```
 
 ## Sets and Tuples
-Sets and tuples are the ways JMPL uses to store collections of objects. Sets and tuples are both first-clas meaning they can be stored as variables and used just as any other value would. Both structures can hold any reasonable number of any value, this includes: numbers, booleans, strings, functions, and nested sets and tuples.
+Sets and tuples are the ways JMPL uses to store collections of objects. Sets and tuples are both first-class meaning they can be stored as variables and used just as any other value would. Both structures can hold any reasonable number of any value, this includes: numbers, booleans, strings, functions, and nested sets and tuples.
 
 ### Sets
 Sets are unordered collections of unique elements.
