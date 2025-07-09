@@ -66,13 +66,6 @@ let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
 
-Sets can also be constructed using the omission operator (`...`):
-```JavaScript
-out {1 ... 5} // {1, 2, 3, 4, 5}
-out {1, 3 ... 9} // {1, 3, 5, 7, 9}
-```
-
-
 ### Tuples
 Tuples are ordered, immutable collections of elements.
 Tuple literals are defined with parentheses (`()`) and elements are spaced with commas.
@@ -88,6 +81,14 @@ let a = (1, 2)
 out a[0] // 1
 ```
 Tuple values can not be reassigned.
+
+Tuplse and sets can also be constructed using the omission operator (`...`). 
+This takes the form {first ... last} or {first, next ... last} where first, next, and last are integers.
+```JavaScript
+out {1 ... 5} // {1, 2, 3, 4, 5}
+out (0 ... 4) // (0, 1, 2, 3, 4)
+out {1, 3 ... 9} // {1, 3, 5, 7, 9}
+```
 
 ## Operators
 To closely follow mathematical syntax, JMPL uses UTF-8 encoding to recognise Unicode characters. This means operators without a designated key on standard keyboards can be used in place of their ASCII representations.
