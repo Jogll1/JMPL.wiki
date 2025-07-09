@@ -55,7 +55,7 @@ out x // 7
 ```
 
 ## Sets and Tuples
-Sets and tuples are the ways JMPL uses to store collections of objects. Sets and tuples are both first-class meaning they can be stored as variables and used just as any other value would. Both structures can hold any reasonable number of any value, which includes numbers, booleans, strings, functions, and nested sets and tuples.
+Sets and tuples are the ways JMPL uses to store collections of objects. Sets and tuples are both first-class meaning they can be stored as variables and used just as any other value would. Both structures can hold any reasonable number of any value, which includes numbers, booleans, strings, functions, nested sets, and tuples.
 
 ### Sets
 Sets are unordered collections of unique elements.
@@ -138,7 +138,7 @@ Set operators are used to perform operations or queries on sets.
 | `in`        | `∈` (Unicode U+2208) | Checks if the left value is a member of the righthand set. | `a ∈ S` |
 | `#`         | n/a                  | Returns the size of a set. | `#S` |
 
-The cardinality operator `#` can also be used to get the size of any measurable value.
+The cardinality operator `#` is used to get the size of any measurable value.
 ```
 out #"Hello" // 5
 out #(1, 2, 3) // 3
