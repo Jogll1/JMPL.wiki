@@ -29,7 +29,7 @@ Block statements can be initialised with indentations. This creates a new scope.
 ### Output
 The `out` keyword prints an expression to the console.
 
-```TypeScript
+```JavaScript
 out "Hello, world!"
 ```
 
@@ -140,7 +140,7 @@ Set operators are used to perform operations or queries on sets.
 | `#`         | n/a                  | Returns the size of a set. | `#S` |
 
 The cardinality operator `#` is used to get the size of any measurable value.
-```
+```JavaScript
 out #"Hello" // 5
 out #(1, 2, 3) // 3
 out #(-3.5) // 3.5
