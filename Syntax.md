@@ -66,6 +66,18 @@ let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
 
+Sets can also be constructed using set-builder notation.
+
+```JavaScript
+let S = {x ∈ {1 ... 10} | x mod 2 = 0}
+out S // {2, 4, 6, 8, 10}
+
+let T = {(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}
+out T // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
+```
+
+This takes the form {expression | qualifiers}. Qualifiers are delimited by commas and can either be a generator in the form 'x ∈ S' or a predicate. There must be at least one generator. Once a generator has been created with 'x ∈ S' any further uses of 'x ∈ S' creates a set membership prediate.
+
 ### Tuples
 Tuples are ordered, immutable collections of elements.
 Tuple literals are defined with parentheses (`()`) and elements are spaced with commas.
@@ -108,7 +120,7 @@ Relational operators are used to compare two values and return a boolean result.
 
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
-| `==`     | n/a                  | Checks if two values are equal. | `a == b` |
+| `=`     | n/a                   | Checks if two values are equal. | `a = b` |
 | `/=`     | `≠` (Unicode U+2260) | Checks if two values are not equal. | `a ≠ b` |
 | `<`      | n/a                  | Checks if the left value is less than the right. | `a < b` |
 | `>`      | n/a                  | Checks if the left value is greater than the right. | `a > b` |
