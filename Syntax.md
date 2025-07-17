@@ -95,7 +95,7 @@ out a[0] // 1
 let b = "Hello"
 out b[1] // "e"
 ```
-Tuple values can not be reassigned.
+However, strings are not tuples (yet). Tuple values can not be reassigned.
 
 Tuplse and sets can also be constructed using the omission operator (`...`). 
 This takes the form {first ... last} or {first, next ... last} where first, next, and last are integers.
