@@ -276,7 +276,7 @@ out c // 50
 
 ## Other
 ### Quantifiers
-Quantifiers are an efficient way to query a set based on a prediacte without having to use a for loop. There are two types: the universal quantifier (`∀` or `forall`) and the existential quantifier (`∃` or `exists`). As per usual, both the symbol and keyword can be used.
+Quantifiers are an efficient way to query a set based on a prediacte without having to use a for loop. There are two types: the universal quantifier (`∀` or `forall`) and the existential quantifier (`∃` or `exists`). As per usual, both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together.
 The syntax for a quantifier is:
 ```JavaScript
 quantifier var in Set, predicate(var)
