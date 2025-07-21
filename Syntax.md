@@ -281,6 +281,7 @@ The syntax for a quantifier is:
 ```JavaScript
 quantifier var in Set, predicate(var)
 ```
+The comma is 'consumed' by the interpreter so it is not detected as multiple parameters if passed as an input to a function.
 
 Examples:
 ```JavaScript
