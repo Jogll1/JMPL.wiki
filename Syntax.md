@@ -153,8 +153,9 @@ Set operators are used to perform operations or queries on sets.
 | `subseteq`  | `⊆` (Unicode U+2286) | Checks if the left set is a subset of the right. | `A ⊆ B` |
 | `in`        | `∈` (Unicode U+2208) | Checks if the left value is a member of the righthand set. | `a ∈ S` |
 | `#`         | n/a                  | Returns the size of a set. | `#S` |
+| `arb`       | n/a                  | Returns an arbitrary value of a set (usually the first). | `arb S` |
 
-The cardinality operator `#` is used to get the size of any measurable value.
+The cardinality operator `#` can also be used to get the size of any measurable value.
 ```JavaScript
 out #"Hello" // 5
 out #(1, 2, 3) // 3
@@ -276,7 +277,10 @@ out c // 50
 
 ## Other
 ### Quantifiers
-Quantifiers are an efficient way to query a set based on a prediacte without having to use a for loop. There are two types: the universal quantifier (`∀` or `forall`) and the existential quantifier (`∃` or `exists`). As per usual, both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together.
+Quantifiers are an efficient way to query a set based on a predicate without having to use a for loop. There are three types: the universal quantifier (`∀` or `forall`), the existential quantifier (`∃` or `exists`), and the choice quantifier (`some`). As per usual, both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together. 
+
+Working how they do in first-order logic, the `forall` returns true if all elements in a set satisfy the predicate while `exists` returns true if any values satisfy the predicate. Similarly to the existential quantifier, `some` returns the first element that satisfies the preciate or `null` if none do.
+
 The syntax for a quantifier is:
 ```JavaScript
 quantifier var in Set, predicate(var)
@@ -292,4 +296,7 @@ out ∀x ∈ S, x > 3 // false
 
 out ∃x ∈ S, x > 3 // true
 out ∃x ∈ S, x < 1 // false
+
+out some x ∈ S, x > 3 // 4
+out some x ∈ S, x < 1 // null
 ```
