@@ -8,7 +8,7 @@ This page provides an overview of the core syntax of the JMPL language.
 - [Operators](#operators)
 - [Control Flow](#control-flow)
 - [Functions](#functions)
-- [Mathematical Constructs](#mathematical-constructs)
+- [Other](#other)
 
 ---
 
@@ -103,7 +103,7 @@ This takes the form {first ... last} or {first, next ... last} where first, next
 out {1 ... 5} // {1, 2, 3, 4, 5}
 out (0 ... 4) // (0, 1, 2, 3, 4)
 out {1, 3 ... 9} // {1, 3, 5, 7, 9}
-```
+``` 
 
 ## Operators
 To closely follow mathematical syntax, JMPL uses UTF-8 encoding to recognise Unicode characters. This means operators without a designated key on standard keyboards can be used in place of their ASCII representations.
@@ -272,4 +272,23 @@ let b = f(g(5))
 let c = g(f(5))
 out b // 100
 out c // 50
+```
+
+## Other
+### Quantifiers
+Quantifiers are an efficient way to query a set based on a prediacte without having to use a for loop. There are two types: the universal quantifier (`∀` or `forall`) and the existential quantifier (`∃` or `exists`). As per usual, both the symbol and keyword can be used.
+The syntax for a quantifier is:
+```JavaScript
+quantifier var in Set, predicate(var)
+```
+
+Examples:
+```JavaScript
+let S = {1, 2, 3, 4}
+
+out ∀x ∈ S, x < 5 // true
+out ∀x ∈ S, x > 3 // false
+
+out ∃x ∈ S, x > 3 // true
+out ∃x ∈ S, x < 1 // false
 ```
