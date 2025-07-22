@@ -80,11 +80,12 @@ This takes the form {expression | qualifiers}. Qualifiers are delimited by comma
 
 ### Tuples
 Tuples are ordered, immutable collections of elements.
-Tuple literals are defined with parentheses (`()`) and elements are spaced with commas.
+Tuple literals are defined with parentheses (`()`) and elements are spaced with commas. A 1-tuple can be defined with `(x,)`.
 
 ```JavaScript
 let a = (1, 2)
 let b = (0, "a")
+let c = (0,)
 ```
 
 Unlike sets, tuples (and strings) can be indexed with subscript notation:
