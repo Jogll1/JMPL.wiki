@@ -277,7 +277,7 @@ out c // 50
 
 ## Other
 ### Quantifiers
-Quantifiers are an efficient way to query a set based on a predicate without having to use a for loop. There are three types: the universal quantifier (`∀` or `forall`), the existential quantifier (`∃` or `exists`), and the choice quantifier (`some`). As per usual, both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together. 
+Quantifiers are an efficient way to query a set based on a predicate without having to use a for loop. There are three types: the universal quantifier (`∀` or `forall`), the existential quantifier (`∃` or `exists`), and the choice quantifier (`some`). As per usual, both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together. For quantifiers to work, the predicate must be valid for all members of the set.
 
 Working how they do in first-order logic, the `forall` returns true if all elements in a set satisfy the predicate while `exists` returns true if any values satisfy the predicate. Similarly to the existential quantifier, `some` returns the first element that satisfies the preciate or `null` if none do.
 
