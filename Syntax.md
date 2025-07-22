@@ -27,10 +27,10 @@ Statements should be separated by a `;` or `\n` (newline). Statements can end wi
 Block statements can be initialised with indentations. This creates a new scope. Statements in the same block must have the indent level counted in spaces. Tab characters are not allowed. Blocks can only be created in functions or control statements.
 
 ### Output
-The `out` keyword prints an expression to the console.
+The `print` function prints an expression to the console. The `println` function can also be used to append a new line to the output. 
 
 ```JavaScript
-out "Hello, world!"
+print("Hello, world!")
 ```
 
 ## Variables
