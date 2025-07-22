@@ -25,3 +25,4 @@ For any function that takes at least one argument, you can assume it will return
 | min(x, y) | Returns the minimum of x and y. |
 | floor(x, y) | Returns the floor of x. |
 | ceil(x, y) | Returns the ceiling of x. |
+| round(x, y) | Returns the rounded value of x. |
