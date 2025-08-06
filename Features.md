@@ -10,6 +10,14 @@ For any function that takes at least one argument, you can assume it will return
 | Function | Description |
 |----------|-------------|
 | clock() | Returns the time the program has been running in seconds. |
+| sleep(s) | Pauses the program for s seconds. |
+| type(x) | Returns the type of a value as a string. |
+
+## I/O
+| Function | Description |
+|----------|-------------|
+| print(x) | Outputs text to the console. |
+| println(x) | Outputs text to the console and appends a newline. |
 
 ## Mathematical Functions
 | Function | Description |
