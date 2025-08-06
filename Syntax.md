@@ -30,7 +30,7 @@ Block statements can be initialised with indentations. This creates a new scope.
 The `print` function prints an expression to the console. The `println` function can also be used to append a new line to the output. 
 
 ```JavaScript
-print("Hello, world!")
+println("Hello, world!")
 ```
 
 ## Variables
@@ -48,10 +48,10 @@ Variables can be reassigned with `:=`.
 
 ```JavaScript
 let x = 5
-out x // 5
+println(x) // 5
 
 x := 7
-out x // 7
+println(x) // 7
 ```
 
 ## Sets and Tuples
@@ -72,8 +72,8 @@ Sets can also be constructed using set-builder notation.
 let S = {x ∈ {1 ... 10} | x mod 2 = 0}
 let T = {(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}
 
-out S // {2, 4, 6, 8, 10}
-out T // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
+println(S) // {2, 4, 6, 8, 10}
+println(T) // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
 ```
 
 This takes the form {expression | qualifiers}. Qualifiers are delimited by commas and can either be a generator in the form 'x ∈ S' or a predicate. There must be at least one generator. Once a generator has been created with 'x ∈ S' any further uses of 'x ∈ S' creates a set membership prediate.
@@ -91,19 +91,19 @@ let c = (0,)
 Unlike sets, tuples (and strings) can be indexed with subscript notation:
 ```JavaScript
 let a = (1, 2)
-out a[0] // 1
+println(a[0]) // 1
 
 let b = "Hello"
-out b[1] // "e"
+println(b[1]) // "e"
 ```
 However, strings are not tuples (yet). Tuple values can not be reassigned.
 
 Tuplse and sets can also be constructed using the omission operator (`...`). 
 This takes the form {first ... last} or {first, next ... last} where first, next, and last are integers.
 ```JavaScript
-out {1 ... 5} // {1, 2, 3, 4, 5}
-out (0 ... 4) // (0, 1, 2, 3, 4)
-out {1, 3 ... 9} // {1, 3, 5, 7, 9}
+println({1 ... 5}) // {1, 2, 3, 4, 5}
+println((0 ... 4)) // (0, 1, 2, 3, 4)
+println({1, 3 ... 9}) // {1, 3, 5, 7, 9}
 ``` 
 
 ## Operators
@@ -158,9 +158,9 @@ Set operators are used to perform operations or queries on sets.
 
 The cardinality operator `#` can also be used to get the size of any measurable value.
 ```JavaScript
-out #"Hello" // 5
-out #(1, 2, 3) // 3
-out #(-3.5) // 3.5
+println(#"Hello") // 5
+println(#(1, 2, 3)) // 3
+println(#(-3.5)) // 3.5
 ```
 
 ## Control Flow
@@ -230,12 +230,12 @@ Functions are declared using the `func` keyword. Functions require parentheses t
 
 ```JavaScript
 // One-line function
-func f(x) = out x
+func f(x) = println(x)
 
 // Block function
 func g(x, y) =
     let r = x + y
-    out r
+    println(r)
 
 // Calling the function
 f(5)
@@ -256,9 +256,9 @@ func g(x) = x * x
 func h(x) = 2 * x
 
 // Calling the function
-out f(3) // 9
-out g(4) // 64
-out h(5) // 10
+println(f(3)) // 9
+println(g(4)) // 64
+println(h(5)) // 10
 ```
 
 Functions that return a value can be composed or stored as a variable.
@@ -268,12 +268,12 @@ func f(x) = x * x
 func g(x) = 2 * x
 
 let a = f(5)
-out a // 25
+println(a) // 25
 
 let b = f(g(5))
 let c = g(f(5))
-out b // 100
-out c // 50
+println(b) // 100
+println(c) // 50
 ```
 
 ## Other
@@ -284,20 +284,19 @@ Working how they do in first-order logic, the `forall` returns true if all eleme
 
 The syntax for a quantifier is:
 ```JavaScript
-quantifier var in Set, predicate(var)
+quantifier var in Set | predicate(var)
 ```
-The comma is 'consumed' by the interpreter so it is not detected as multiple parameters if passed as an input to a function.
 
 Examples:
 ```JavaScript
 let S = {1, 2, 3, 4}
 
-out ∀x ∈ S, x < 5 // true
-out ∀x ∈ S, x > 3 // false
+println(∀x ∈ S | x < 5) // true
+println(∀x ∈ S | x > 3) // false
 
-out ∃x ∈ S, x > 3 // true
-out ∃x ∈ S, x < 1 // false
+println(∃x ∈ S | x > 3) // true
+println(∃x ∈ S | x < 1) // false
 
-out some x ∈ S, x > 3 // 4
-out some x ∈ S, x < 1 // null
+println(some x ∈ S | x > 3) // 4
+println(some x ∈ S | x < 1) // null
 ```
