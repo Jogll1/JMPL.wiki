@@ -11,13 +11,14 @@ For any function that takes at least one argument, you can assume it will return
 |----------|-------------|
 | clock() | Returns the time the program has been running in seconds. |
 | sleep(s) | Pauses the program for s seconds. |
-| type(x) | Returns the type of a value as a string. |
+| type(x) | Returns the type of a value as a string. <br> This can be: bool, null, number, function, native, set, tuple, or string. |
 
 ## I/O
 | Function | Description |
 |----------|-------------|
 | print(x) | Outputs text to the console. |
 | println(x) | Outputs text to the console and appends a newline. |
+| input() | Gets a line of input from the console. |
 
 ## Mathematical Functions
 | Function | Description |
