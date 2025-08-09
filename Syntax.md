@@ -284,7 +284,7 @@ Working how they do in first-order logic, the `forall` returns true if all eleme
 
 The syntax for a quantifier is:
 ```JavaScript
-quantifier var in Set | predicate(var)
+quantifier var in Set | predicate
 ```
 
 Examples:
