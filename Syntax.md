@@ -4,6 +4,7 @@ This page provides an overview of the core syntax of the JMPL language.
 ## Contents
 - [Basic Syntax](#basic-syntax)
 - [Variables](#variables)
+- [Data Types](#data-types)
 - [Sets and Tuples](#sets-and-tuples)
 - [Operators](#operators)
 - [Control Flow](#control-flow)
@@ -26,16 +27,23 @@ Statements should be separated by a `;` or `\n` (newline). Statements can end wi
 
 Block statements can be initialised with indentations. This creates a new scope. Statements in the same block must have the indent level counted in spaces. Tab characters are not allowed. Blocks can only be created in functions or control statements.
 
-### Output
+### I/O
 The `print` function prints an expression to the console. The `println` function can also be used to append a new line to the output. 
 
 ```JavaScript
 println("Hello, world!")
 ```
 
+The `input` function can be used to get user input.
+
+```JavaScript
+let name = input()
+println("Your name is " + name)
+```
+
 ## Variables
 Variables are dynamically typed and are initialised with the `let` keyword.
-As data types are dynamic, there are currently only double, boolean, string, and null types. Strings are surrounded in double quotation marks and booleans can be either `true` or `false`. Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
+Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
 
 ```JavaScript
 let x = 5
@@ -54,6 +62,31 @@ x := 7
 println(x) // 7
 ```
 
+## Data Types
+Data types are determined dynamically in JMPL. Data types are split between Values and Objects.
+
+Currently, the value types are: null, boolean, number, and char.
+The object types are: string, function, native (function), set, and tuple.
+
+Strings are defined with double quotes and characters with single quotes. Strings and characters can store any Unicode value up to U+10FFFF. Escape sequences are also supported in both strings and characters.
+
+```
+let str_1 = "Hello"
+let str_2 = "World!"
+let str_3 = "∀x ≤ 5"
+
+let c_1 = 'b'
+let c_2 = '∂'
+let c_3 = '\u2202' 
+```
+
+Strings can also be indexed with subscript notation, which returns a character. 
+
+```
+let str = "I ♥ JMPL"
+println(str[3]) // ♥
+```
+
 ## Sets and Tuples
 Sets and tuples are the ways JMPL uses to store collections of objects. Sets and tuples are both first-class meaning they can be stored as variables and used just as any other value would. Both structures can hold any value, which includes numbers, booleans, strings, functions, nested sets, and tuples. Nulls can be stored in tuples but not sets.
 
@@ -69,7 +102,7 @@ let T = {1, 2, {3, 4}}
 Sets can also be constructed using set-builder notation.
 
 ```JavaScript
-let S = {x ∈ {1 ... 10} | x mod 2 = 0}
+let S = {x ∈ {1 ... 10} | x mod 2 == 0}
 let T = {(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}
 
 println(S) // {2, 4, 6, 8, 10}
@@ -88,15 +121,12 @@ let b = (0, "a")
 let c = (0,)
 ```
 
-Unlike sets, tuples (and strings) can be indexed with subscript notation:
+Unlike sets, tuples can be indexed with subscript notation:
 ```JavaScript
 let a = (1, 2)
 println(a[0]) // 1
-
-let b = "Hello"
-println(b[1]) // "e"
 ```
-However, strings are not tuples (yet). Tuple values can not be reassigned.
+Tuple values can not be reassigned.
 
 Tuplse and sets can also be constructed using the omission operator (`...`). 
 This takes the form {first ... last} or {first, next ... last} where first, next, and last are integers.
@@ -124,7 +154,7 @@ Relational operators are used to compare two values and return a boolean result.
 
 | Operator | Mathematical symbol  | Description       | Example  |
 |----------|----------------------|-------------------|----------|
-| `=`     | n/a                   | Checks if two values are equal. | `a = b` |
+| `==`     | n/a                   | Checks if two values are equal. | `a == b` |
 | `/=`     | `≠` (Unicode U+2260) | Checks if two values are not equal. | `a ≠ b` |
 | `<`      | n/a                  | Checks if the left value is less than the right. | `a < b` |
 | `>`      | n/a                  | Checks if the left value is greater than the right. | `a > b` |
