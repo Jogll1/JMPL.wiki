@@ -70,7 +70,7 @@ The object types are: string, function, native (function), set, and tuple.
 
 Strings are defined with double quotes and characters with single quotes. Strings and characters can store any Unicode value up to U+10FFFF. Escape sequences are also supported in both strings and characters.
 
-```
+```JavaScript
 let str_1 = "Hello"
 let str_2 = "World!"
 let str_3 = "∀x ≤ 5"
@@ -82,7 +82,7 @@ let c_3 = '\u2202'
 
 Strings can also be indexed with subscript notation, which returns a character. 
 
-```
+```JavaScript
 let str = "I ♥ JMPL"
 println(str[3]) // ♥
 ```
