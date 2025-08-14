@@ -2,6 +2,7 @@ This page provides an overview of the features of JMPL and its standard library 
 
 ## Contents
 - [General Purpose](#general-purpose)
+- [I/O](#i-o)
 - [Mathematical Functions](#mathematical-functions)
 
 For any function that takes at least one argument, you can assume it will return null when given any wrong type arguments.
