@@ -84,7 +84,7 @@ Strings can also be indexed with subscript notation, which returns a character.
 
 ```JavaScript
 let str = "I ♥ JMPL"
-println(str[3]) // ♥
+println(str[2]) // ♥
 ```
 
 ## Sets and Tuples
