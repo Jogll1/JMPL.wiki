@@ -184,7 +184,7 @@ Set operators are used to perform operations or queries on sets.
 | `subseteq`  | `⊆` (Unicode U+2286) | Checks if the left set is a subset of the right. | `A ⊆ B` |
 | `in`        | `∈` (Unicode U+2208) | Checks if the left value is a member of the righthand set. | `a ∈ S` |
 | `#`         | n/a                  | Returns the size of a set. | `#S` |
-| `arb`       | n/a                  | Returns an arbitrary value of a set (usually the first). | `arb S` |
+| `arb`       | n/a                  | Returns a random value from a set. | `arb S` |
 
 The cardinality operator `#` can also be used to get the size of any measurable value.
 ```JavaScript
