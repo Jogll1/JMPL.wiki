@@ -99,8 +99,16 @@ let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
 
-Sets can also be constructed using set-builder notation.
+### Set-builder Notation
+Sets can also be constructed using set-builder notation, with syntax very similar to the concept in set theory.
 
+The syntax for set-builder notation is:
+```JavaScript
+{expression | qualifiers}
+```
+
+
+Examples:
 ```JavaScript
 let S = {x ∈ {1 ... 10} | x mod 2 == 0}
 let T = {(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}
@@ -108,8 +116,6 @@ let T = {(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}
 println(S) // {2, 4, 6, 8, 10}
 println(T) // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
 ```
-
-This takes the form {expression | qualifiers}. Qualifiers are delimited by commas and can either be a generator in the form 'x ∈ S' or a predicate. There must be at least one generator. Once a generator has been created with 'x ∈ S' any further uses of 'x ∈ S' creates a set membership prediate.
 
 ### Tuples
 Tuples are ordered, immutable collections of elements.
