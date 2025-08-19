@@ -104,17 +104,17 @@ Sets can also be constructed using set-builder notation, with syntax very simila
 
 The syntax for set-builder notation is:
 ```JavaScript
-{expression | qualifiers}
+{<expression> | <qualifiers>}
 ```
 
+Qualifiers are delimited by commas and can either be a generator or a predicate. A generator is created with 'x ∈ I' or 'x in I' where I is an iterable object (set, tuple, or string). There can be unlimited generators, given there is at least one. A single generator can replace the expression. Once a generator has been created with 'x ∈ S' where S is a set, any further uses of 'x ∈ S' defines a set membership prediate.
 
 Examples:
 ```JavaScript
-let S = {x ∈ {1 ... 10} | x mod 2 == 0}
-let T = {(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}
-
-println(S) // {2, 4, 6, 8, 10}
-println(T) // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
+println({x ∈ {1 ... 10} | x mod 2 == 0}) // {2, 4, 6, 8, 10}
+println({(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}) // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
+println({x^2 | x ∈ (1, 4, 6)}) // {1, 16, 36}
+println({x | x ∈ "Hello"}) // {'H', 'e', 'l', 'o'}
 ```
 
 ### Tuples
@@ -244,22 +244,24 @@ while <condition> do
 ```
 
 ### For loops
-For loops are declared with the `for` keyword. For loops are exclusively used to iterate through the members of a set without ordering them. To create a `for` loop, a loop variable must be initialised as an arbitrary member of a set. An optional predicate can follow to restrict this member. The `do` keyword must follow the predicate or set.
+For loops are declared with the `for` keyword. For loops are used to iterate through the members of an iterable object.
 
 The syntax for a for loop is:
 ```
 // For loop without a predicate
-for <variable> in <set> do <statement>
+for <variable> in <iterable> do <statement>
 
 // For loop with a predicate
-for <variable> in <set> | <predicate> do <statement>
+for <variable> in <iterable> | <predicate> do <statement>
 
 // Block for loop
-for <variable> in <set> | <predicate> do 
+for <variable> in <iterable> | <predicate> do 
     <statement 1>
     <statement 2>
     ...
 ```
+
+Where an iterable can be any iterable object (set, tuple, or string).
 
 ## Functions
 Functions are declared using the `func` keyword. Functions require parentheses to follow the function identifier. Parameters can be defined inbetween the parentheses and seperarated by commas. There is no need for the `let` keyword when defining parameters. A `=` must follow the parentheses before the body of the function is defined. The syntax for defining functions looks like this:
@@ -314,25 +316,26 @@ println(c) // 50
 
 ## Other
 ### Quantifiers
-Quantifiers are an efficient way to query a set based on a predicate without having to use a for loop. There are three types: the universal quantifier (`∀` or `forall`), the existential quantifier (`∃` or `exists`), and the choice quantifier (`some`). As per usual, both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together. For quantifiers to work, the predicate must be valid for all members of the set.
+Quantifiers are an efficient way to query an iterable object based on a predicate without having to use a for loop. There are three types: the universal quantifier (`∀` or `forall`), the existential quantifier (`∃` or `exists`), and the choice quantifier (`some`). Both the symbol and keyword can be used. Quantifiers have a precendence just above `and` and `or` so they can be composed together. For quantifiers to work, the predicate must be valid for all members of the iterable object, or an error will be thrown.
 
 Working how they do in first-order logic, the `forall` returns true if all elements in a set satisfy the predicate while `exists` returns true if any values satisfy the predicate. Similarly to the existential quantifier, `some` returns the first element that satisfies the preciate or `null` if none do.
 
 The syntax for a quantifier is:
 ```JavaScript
-quantifier var in Set | predicate
+quantifier <variable> in <iterable> | <predicate>
 ```
 
 Examples:
 ```JavaScript
 let S = {1, 2, 3, 4}
+let T = (-1, 4, 8, 6)
 
 println(∀x ∈ S | x < 5) // true
-println(∀x ∈ S | x > 3) // false
+println(∀x ∈ T | x > 3) // false
 
 println(∃x ∈ S | x > 3) // true
 println(∃x ∈ S | x < 1) // false
 
-println(some x ∈ S | x > 3) // 4
+println(some x ∈ T | x > 3) // 4
 println(some x ∈ S | x < 1) // null
 ```
