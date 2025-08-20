@@ -80,11 +80,13 @@ let c_2 = '∂'
 let c_3 = '\u2202' 
 ```
 
-Strings can also be indexed or sliced with subscript notation, which returns a character or a string respectively. 
+Strings can also be indexed or sliced with subscript notation, which returns a character or a string respectively. Indices can be positive or negative regarding they in the range -size <= index < size.
 
 ```JavaScript
 let str = "I♥JMPL"
 println(str[1]) // ♥
+println(str[-1]) // L
+
 println(str[1:3]) // ♥JM
 println(str[2:]) // JMPL
 println(str[:2]) // I♥J
@@ -102,7 +104,7 @@ let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
 
-### Set-builder Notation
+### Set-builder notation
 Sets can also be constructed using set-builder notation, with syntax very similar to the concept in set theory.
 
 The syntax for set-builder notation is:
@@ -130,10 +132,12 @@ let b = (0, "a")
 let c = (0,)
 ```
 
-Unlike sets, tuples can be indexed and sliced with subscript notation:
+Unlike sets, tuples can be indexed and sliced with subscript notation the same way as strings:
 ```JavaScript
 let a = (1, 2, 3, 4)
 println(a[0]) // 1
+println(a[-1]) // 4
+
 println(a[1:2]) // (2, 3)
 println(a[:1]) // (1, 2)
 println(a[1:]) // (2, 3, 4)
@@ -318,6 +322,23 @@ let b = f(g(5))
 let c = g(f(5))
 println(b) // 100
 println(c) // 50
+```
+
+### Anonymous functions
+
+Anonymous functions can be created wherever an expression is valid. To distinguish anonymous functions from regular functions they have the syntax:
+
+```
+func (<parameters>) -> <expression>
+```
+
+The symbol '→' (U+2192) can be used in place of the '->'.
+
+Examples:
+```JavaScript
+let x = func (y) -> y + 1
+
+println(x(5)) // 6
 ```
 
 ## Other
