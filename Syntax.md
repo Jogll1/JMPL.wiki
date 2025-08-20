@@ -80,11 +80,14 @@ let c_2 = '∂'
 let c_3 = '\u2202' 
 ```
 
-Strings can also be indexed with subscript notation, which returns a character. 
+Strings can also be indexed or sliced with subscript notation, which returns a character or a string respectively. 
 
 ```JavaScript
-let str = "I ♥ JMPL"
-println(str[2]) // ♥
+let str = "I♥JMPL"
+println(str[1]) // ♥
+println(str[1:3]) // ♥JM
+println(str[2:]) // JMPL
+println(str[:2]) // I♥J
 ```
 
 ## Sets and Tuples
