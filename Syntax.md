@@ -130,10 +130,13 @@ let b = (0, "a")
 let c = (0,)
 ```
 
-Unlike sets, tuples can be indexed with subscript notation:
+Unlike sets, tuples can be indexed and sliced with subscript notation:
 ```JavaScript
-let a = (1, 2)
+let a = (1, 2, 3, 4)
 println(a[0]) // 1
+println(a[1:2]) // (2, 3)
+println(a[:1]) // (1, 2)
+println(a[1:]) // (2, 3, 4)
 ```
 Tuple values can not be reassigned.
 
