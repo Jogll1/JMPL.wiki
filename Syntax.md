@@ -87,9 +87,9 @@ let str = "I♥JMPL"
 println(str[1]) // ♥
 println(str[-1]) // L
 
-println(str[1:3]) // ♥JM
-println(str[2:]) // JMPL
-println(str[:2]) // I♥J
+println(str[1 ... 3]) // ♥JM
+println(str[2 ...]) // JMPL
+println(str[... 2]) // I♥J
 ```
 
 ## Sets and Tuples
@@ -138,9 +138,9 @@ let a = (1, 2, 3, 4)
 println(a[0]) // 1
 println(a[-1]) // 4
 
-println(a[1:2]) // (2, 3)
-println(a[:1]) // (1, 2)
-println(a[1:]) // (2, 3, 4)
+println(a[1 ... 2]) // (2, 3)
+println(a[... 1]) // (1, 2)
+println(a[1 ...]) // (2, 3, 4)
 ```
 Tuple values can not be reassigned.
 
