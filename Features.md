@@ -23,6 +23,13 @@ Core is a module that is imported implicitly at the start of a module being ran.
 | println(x) | Outputs text to the console and appends a newline. |
 | input() | Gets a line of input from the console. |
 
+### Types
+| Function | Description |
+|----------|-------------|
+| type(x) | Returns the type of a value as a string. <br> This can be: BOOL, NULL, NUMBER, FUNCTION, NATIVE, SET, TUPLE, CHAR, or STRING. |
+| toNum(x) | Casts a value to a number. Can cast bools, numbers, chars, and strings. All other values return null. Invalid strings will return 0. |
+| toStr(x) | Casts a value to a string. |
+
 ## Math
 Math is a built-in module that can be accessed with the code `with "math"`. It provides various mathematical functions.
 
