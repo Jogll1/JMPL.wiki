@@ -9,6 +9,7 @@ This page provides an overview of the core syntax of the JMPL language.
 - [Operators](#operators)
 - [Control Flow](#control-flow)
 - [Functions](#functions)
+- [Modules](#modules)
 - [Other](#other)
 
 ---
@@ -340,6 +341,23 @@ let x = func (y) -> y + 1
 
 println(x(5)) // 6
 ```
+
+## Modules
+Functions and global variables can be imported from other files (called modules) using the `with` syntax. 
+
+```
+with "path/to/file.jmpl"
+```
+
+The path can be absolute or relative, given it is relative to the location the interpreter is being ran at.
+There are also built-in modules that can be imported by substituting the path with a module name. So far the current modules are:
+
+```
+with "math"
+```
+
+And an implicitly imported, inaccessible `core` module.
+The description of the built-in modules can be found <a href="https://github.com/Jogll1/JMPL/wiki/Features">here<a>.
 
 ## Other
 ### Quantifiers
