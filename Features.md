@@ -34,15 +34,25 @@ strings starting with a valid number will be converted to that number. |
 ## Math
 Math is a built-in module that can be accessed with the code `with "math"`. It provides various mathematical functions.
 
+### Constants
 | Function | Description |
 |----------|-------------|
 | pi() | Returns an approximation of pi (3.14159265358979323846). |
+
+
+### Trigonometry
+| Function | Description |
+|----------|-------------|
 | arcsin(x) | Returns the inverse sine of x given x is in radians. |
 | arccos(x) | Returns the inverse cosine of x given x is in radians. |
 | arctan(x) | Returns the inverse tangent of x given x is in radians. |
 | sin(x) | Returns the sine of x given x is in radians. |
 | cos(x) | Returns the cosine of x given x is in radians. |
 | tan(x) | Returns the tangent of x given x is in radians. |
+
+### Misc.
+| Function | Description |
+|----------|-------------|
 | max(x, y) | Returns the maximum of x and y. |
 | min(x, y) | Returns the minimum of x and y. |
 | floor(x, y) | Returns the floor of x. |
