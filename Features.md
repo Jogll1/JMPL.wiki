@@ -1,27 +1,31 @@
-This page provides an overview of the features of JMPL and its standard library (natives).
+This page provides an overview of the features of JMPL, its standard library (natives), and its built-in modules.
 
 ## Contents
-- [General Purpose](#general-purpose)
-- [I/O](#io)
-- [Mathematical Functions](#mathematical-functions)
+- [Core](#core)
+- [Math](#math)
 
 For any function that takes at least one argument, you can assume it will return null when given any wrong type arguments.
 
-## General Purpose
+## Core
+Core is a module that is imported implicitly at the start of a module being ran.
+
+### General Purpose
 | Function | Description |
 |----------|-------------|
 | clock() | Returns the time the program has been running in seconds. |
 | sleep(s) | Pauses the program for s seconds. |
 | type(x) | Returns the type of a value as a string. <br> This can be: BOOL, NULL, NUMBER, FUNCTION, NATIVE, SET, TUPLE, CHAR, or STRING. |
 
-## I/O
+### I/O
 | Function | Description |
 |----------|-------------|
 | print(x) | Outputs text to the console. |
 | println(x) | Outputs text to the console and appends a newline. |
 | input() | Gets a line of input from the console. |
 
-## Mathematical Functions
+## Math
+Math is a built-in module that can be accessed with the code `with "math"`. It provides various mathematical functions.
+
 | Function | Description |
 |----------|-------------|
 | pi() | Returns an approximation of pi (3.14159265358979323846). |
