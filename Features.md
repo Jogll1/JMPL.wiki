@@ -38,6 +38,8 @@ Math is a built-in module that can be accessed with the code `with "math"`. It p
 | Function | Description |
 |----------|-------------|
 | pi() | Returns an approximation of pi (3.14159265358979323846). |
+| e() | Returns an approximation of e (2.71828182845904523536). |
+| epsilon() | Returns  very small positive number (1e-10). |
 
 
 ### Trigonometry
