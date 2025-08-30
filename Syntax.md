@@ -105,7 +105,7 @@ let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
 
-### Set-builder notation
+#### Set-builder notation
 Sets can also be constructed using set-builder notation, with syntax very similar to the concept in set theory.
 
 The syntax for set-builder notation is:
@@ -117,7 +117,7 @@ Qualifiers are delimited by commas and can either be a generator or a predicate.
 
 Examples:
 ```JavaScript
-println({x ∈ {1 ... 10} | x mod 2 == 0}) // {2, 4, 6, 8, 10}
+println({x ∈ {1, 2, 3, 4, 5} | x mod 2 == 0}) // {2, 4}
 println({(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}) // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
 println({x^2 | x ∈ (1, 4, 6)}) // {1, 16, 36}
 println({x | x ∈ "Hello"}) // {'H', 'e', 'l', 'o'}
@@ -145,12 +145,16 @@ println(a[1 ...]) // (2, 3, 4)
 ```
 Tuple values can not be reassigned.
 
+### Omission operation
 Tuplse and sets can also be constructed using the omission operator (`...`). 
-This takes the form {first ... last} or {first, next ... last} where first, next, and last are integers.
+This takes the form {first ... last} or {first, next ... last} where first, next, and last are all integers or all characters.
 ```JavaScript
 println({1 ... 5}) // {1, 2, 3, 4, 5}
 println((0 ... 4)) // (0, 1, 2, 3, 4)
 println({1, 3 ... 9}) // {1, 3, 5, 7, 9}
+
+println({'a' ... 'e'}) // {'a', 'b', 'c', 'd', 'e'}
+println(('a', 'c' ... 'i')) // {'a', 'c', 'e', 'g', 'i'}
 ``` 
 
 ## Operators
