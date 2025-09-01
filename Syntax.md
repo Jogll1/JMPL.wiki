@@ -43,7 +43,7 @@ println("Your name is " + name)
 ```
 
 ### Reserved words
-The following is a list of reserved words JMPL has. A key design goal of JMPL is to make code look like mathematical syntax, so many reserved words and operators have a Unicode symbol replacement. This symbol can be automatically inserted by typing the `\` followed by the keyword if using the 
+The following is a list of reserved words JMPL has. A key design goal of JMPL is to make code look like mathematical syntax, so many reserved words and operators have a Unicode symbol replacement. This symbol can be automatically be inserted by typing the `\` followed by the keyword if using the 
 <a href="https://marketplace.visualstudio.com/items?itemName=jogll1.vscode-jmpl">JMPL VS Code extension</a>. The Unicode values of these symbols can be found under [Operators](#operators).
 
 Here are JMPL's reserved words (and symbols):
