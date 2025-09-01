@@ -365,6 +365,7 @@ There are also built-in modules that can be imported by substituting the path wi
 
 ```
 with "math"
+with "random"
 ```
 
 And an implicitly imported, inaccessible `core` module.
