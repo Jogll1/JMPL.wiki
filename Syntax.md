@@ -42,6 +42,13 @@ let name = input()
 println("Your name is " + name)
 ```
 
+### Reserved words
+The following is a list of reserved words JMPL has. A key design goal of JMPL is to make code look like mathematical syntax, so many reserved words and operators have a Unicode symbol replacement. This symbol can be automatically inserted by typing the `\` followed by the keyword if using the 
+<a href="https://marketplace.visualstudio.com/items?itemName=jogll1.vscode-jmpl">JMPL VS Code extension</a>. The Unicode values of these symbols can be found under [Operators](#operators).
+
+Here are JMPL's reserved words (and symbols):
+`and (∧)`, `arb`, `do`, `else`, `exists (∃)`, `false`, `for`, `forall (∀)`, `func`, `if`, `in (∈)`, `intersect (∩)`, `let`, `mod (%)`, `not (¬)`, `null`, `or (∨)`, `return`, `subseteq (⊆)`, `subset (⊂)`, `some`, `then`, `true`, `union (∪)`, `while`, and `with`.
+
 ## Variables
 Variables are dynamically typed and are initialised with the `let` keyword.
 Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
