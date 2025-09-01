@@ -3,6 +3,7 @@ This page provides an overview of the features of JMPL, its standard library (na
 ## Contents
 - [Core](#core)
 - [Math](#math)
+- [Random](#random)
 
 For any function that takes at least one argument, you can assume it will return null when given any wrong type arguments.
 
@@ -61,3 +62,11 @@ Math is a built-in module that can be accessed with the code `with "math"`. It p
 | floor(x, y) | Returns the floor of x. |
 | ceil(x, y) | Returns the ceiling of x. |
 | round(x, y) | Returns the rounded value of x. |
+
+## Random
+| Function | Description |
+|----------|-------------|
+| seed(x) | Sets the seed of the PRNG. |
+| random() | Returns a random double in the range [0, 1). |
+| randrange(x, y) | Returns a random double in the range [x, y). |
+| randint(x, y) | Returns a random integer in the range [x, y]. |
