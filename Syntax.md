@@ -31,13 +31,13 @@ Block statements can be initialised with indentations. This creates a new scope.
 ### I/O
 The `print` function prints an expression to the console. The `println` function can also be used to append a new line to the output. 
 
-```JavaScript
+```Go
 println("Hello, world!")
 ```
 
 The `input` function can be used to get user input.
 
-```JavaScript
+```Go
 let name = input()
 println("Your name is " + name)
 ```
@@ -53,7 +53,7 @@ Here are JMPL's reserved words (and symbols):
 Variables are dynamically typed and are initialised with the `let` keyword.
 Variable names can include letters from the Latin script (A to Z, a to z) or the Greek script (Α to Ω, α to ω). A digit can be in a variable name given it is not at the start.
 
-```JavaScript
+```Go
 let x = 5
 let π = 3.14
 let p = true
@@ -62,7 +62,7 @@ let s = "Hi"
 
 Variables can be reassigned with `:=`.
 
-```JavaScript
+```Go
 let x = 5
 println(x) // 5
 
@@ -78,7 +78,7 @@ The object types are: string, function, native (function), set, and tuple.
 
 Strings are defined with double quotes and characters with single quotes. Strings and characters can store any Unicode value up to U+10FFFF. Escape sequences are also supported in both strings and characters.
 
-```JavaScript
+```Go
 let str_1 = "Hello"
 let str_2 = "World!"
 let str_3 = "∀x ≤ 5"
@@ -90,7 +90,7 @@ let c_3 = '\u2202'
 
 Strings can also be indexed or sliced with subscript notation, which returns a character or a string respectively. Indices can be positive or negative regarding they in the range -size <= index < size.
 
-```JavaScript
+```Go
 let str = "I♥JMPL"
 println(str[1]) // ♥
 println(str[-1]) // L
@@ -107,7 +107,7 @@ Sets and tuples are the ways JMPL uses to store collections of objects. Sets and
 Sets are unordered collections of unique elements.
 Set literals are defined with braces (`{}`) and elements are spaced with commas.
 
-```JavaScript
+```Go
 let S = {1, 2, 3, 4, 5}
 let T = {1, 2, {3, 4}}
 ```
@@ -116,14 +116,14 @@ let T = {1, 2, {3, 4}}
 Sets can also be constructed using set-builder notation, with syntax very similar to the concept in set theory.
 
 The syntax for set-builder notation is:
-```JavaScript
+```Go
 {<expression> | <qualifiers>}
 ```
 
 Qualifiers are delimited by commas and can either be a generator or a predicate. A generator is created with 'x ∈ I' or 'x in I' where I is an iterable object (set, tuple, or string). There can be unlimited generators, given there is at least one. A single generator can replace the expression. Once a generator has been created with 'x ∈ S' where S is a set, any further uses of 'x ∈ S' defines a set membership prediate.
 
 Examples:
-```JavaScript
+```Go
 println({x ∈ {1, 2, 3, 4, 5} | x mod 2 == 0}) // {2, 4}
 println({(x, y) | x ∈ {1, 2, 3}, y ∈ {1, 2}}) // {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2)}
 println({x^2 | x ∈ (1, 4, 6)}) // {1, 16, 36}
@@ -134,14 +134,14 @@ println({x | x ∈ "Hello"}) // {'H', 'e', 'l', 'o'}
 Tuples are ordered, immutable collections of elements.
 Tuple literals are defined with parentheses (`()`) and elements are spaced with commas. A 1-tuple can be defined with `(x,)`.
 
-```JavaScript
+```Go
 let a = (1, 2)
 let b = (0, "a")
 let c = (0,)
 ```
 
 Unlike sets, tuples can be indexed and sliced with subscript notation the same way as strings:
-```JavaScript
+```Go
 let a = (1, 2, 3, 4)
 println(a[0]) // 1
 println(a[-1]) // 4
@@ -155,7 +155,7 @@ Tuple values can not be reassigned.
 ### Omission operation
 Tuplse and sets can also be constructed using the omission operator (`...`). 
 This takes the form {first ... last} or {first, next ... last} where first, next, and last are all integers or all characters.
-```JavaScript
+```Go
 println({1 ... 5}) // {1, 2, 3, 4, 5}
 println((0 ... 4)) // (0, 1, 2, 3, 4)
 println({1, 3 ... 9}) // {1, 3, 5, 7, 9}
@@ -215,7 +215,7 @@ Set operators are used to perform operations or queries on sets.
 | `arb`       | n/a                  | Returns a random value from a set. | `arb S` |
 
 The cardinality operator `#` can also be used to get the size of any measurable value.
-```JavaScript
+```Go
 println(#"Hello") // 5
 println(#(1, 2, 3)) // 3
 println(#(-3.5)) // 3.5
@@ -226,7 +226,7 @@ println(#(-3.5)) // 3.5
 If statements are declared with the `if` keyword. The `then` keyword must follow the condition of an if statement. If needed, there is also an optional `else` keyword that can follow the if-then statement. Conditions can be put inside parentheses to help with readability and the order expressions are evaluated.
 The syntax for an if statements is:
 
-```
+```Go
 // Simple if-then statement
 if <condition> then <statement>
 
@@ -254,7 +254,7 @@ The condition can be any expression as all expressions have a boolean value. All
 While loops are declared with the `while` keyword. The `do` keyword must follow the condition of an while loop.
 The syntax for a while loop is:
 
-```
+```Go
 // Simple while loop
 while <condition> do <statement>
 
@@ -269,7 +269,7 @@ while <condition> do
 For loops are declared with the `for` keyword. For loops are used to iterate through the members of an iterable object.
 
 The syntax for a for loop is:
-```
+```Go
 // For loop without a predicate
 for <variable> in <iterable> do <statement>
 
@@ -288,7 +288,7 @@ Where an iterable can be any iterable object (set, tuple, or string).
 ## Functions
 Functions are declared using the `func` keyword. Functions require parentheses to follow the function identifier. Parameters can be defined inbetween the parentheses and seperarated by commas. There is no need for the `let` keyword when defining parameters. A `=` must follow the parentheses before the body of the function is defined. The syntax for defining functions looks like this:
 
-```JavaScript
+```Go
 // One-line function
 func f(x) = println(x)
 
@@ -305,7 +305,7 @@ g(1, 2)
 ### Returning a value
 Functions can return values either explicitly or implicitly. To return a value explicitly, the `return` keyword is used, otherwise, the last expression statement is returned implicitly. If no value is given to return, the function will always return `null`.
 
-```JavaScript
+```Go
 // Explicit return
 func f(x) =
     let r = x * x
@@ -323,7 +323,7 @@ println(h(5)) // 10
 
 Functions that return a value can be composed or stored as a variable.
 
-```JavaScript
+```Go
 func f(x) = x * x
 func g(x) = 2 * x
 
@@ -340,14 +340,14 @@ println(c) // 50
 
 Anonymous functions can be created wherever an expression is valid. To distinguish anonymous functions from regular functions they have the syntax:
 
-```
+```Go
 func (<parameters>) -> <expression>
 ```
 
 The symbol '→' (U+2192) can be used in place of the '->'.
 
 Examples:
-```JavaScript
+```Go
 let x = func (y) -> y + 1
 
 println(x(5)) // 6
@@ -356,14 +356,14 @@ println(x(5)) // 6
 ## Modules
 Functions and global variables can be imported from other files (called modules) using the `with` syntax. 
 
-```
+```Go
 with "path/to/file.jmpl"
 ```
 
 The path can be absolute or relative, given it is relative to the location the interpreter is being ran at.
 There are also built-in modules that can be imported by substituting the path with a module name. So far the current modules are:
 
-```
+```Go
 with "math"
 with "random"
 ```
@@ -378,12 +378,12 @@ Quantifiers are an efficient way to query an iterable object based on a predicat
 Working how they do in first-order logic, the `forall` returns true if all elements in a set satisfy the predicate while `exists` returns true if any values satisfy the predicate. Similarly to the existential quantifier, `some` returns the first element that satisfies the preciate or `null` if none do.
 
 The syntax for a quantifier is:
-```JavaScript
+```Go
 quantifier <variable> in <iterable> | <predicate>
 ```
 
 Examples:
-```JavaScript
+```Go
 let S = {1, 2, 3, 4}
 let T = (-1, 4, 8, 6)
 
