@@ -1,4 +1,4 @@
-This page provides an overview of the features of JMPL, its standard library (natives), and its built-in modules.
+This page provides an overview of the features of JMPL, its standard library functions (natives), and its built-in modules.
 
 ## Contents
 - [Core](#core)
