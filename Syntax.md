@@ -152,8 +152,8 @@ println(a[1 ...]) // (2, 3, 4)
 ```
 Tuple values can not be reassigned.
 
-### Omission operation
-Tuplse and sets can also be constructed using the omission operator (`...`). 
+### Range operation
+Tuplse and sets can also be constructed using the range operator (`...`). 
 This takes the form {first ... last} or {first, next ... last} where first, next, and last are all integers or all characters.
 ```Go
 println({1 ... 5}) // {1, 2, 3, 4, 5}
