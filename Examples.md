@@ -77,7 +77,7 @@ a
 A good example that covers a lot of JMPL features is getting the power set (set of all subsets) of a set. This code closely follows the mathematical <a href="https://en.wikipedia.org/wiki/Power_set#Recursive_definition">recursive definition of a power set</a>.
 ```Go
 func power_set(S) = 
-    if #S == 0 then
+    if S == {} then
         {{}}
     else
         let e = arb S
