@@ -92,3 +92,15 @@ Output:
 ```
 {{}, {0}, {1}, {0, 1}}
 ```
+
+## Set of N Primes
+Another good example is finding the set of the first N primes.
+```Go
+func simple_n_primes(N) = {n ∈ {2 ... N} | ∀d ∈ {2, 3 ... floor(n / 2)} | n mod d ≠ 0}
+
+println(simple_n_primes(20))
+```
+Output:
+```
+{2, 3, 5, 7, 11, 13, 17, 19}
+```
