@@ -15,7 +15,6 @@ Core is a module that is imported implicitly at the start of any program being r
 |----------|-------------|
 | clock() | Returns the time the program has been running in seconds. |
 | sleep(s) | Pauses the program for s seconds. |
-| type(x) | Returns the type of a value as a string. <br> This can be: BOOL, NULL, NUMBER, FUNCTION, NATIVE, SET, TUPLE, CHAR, or STRING. |
 
 ### I/O
 | Function | Description |
