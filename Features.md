@@ -8,7 +8,7 @@ This page provides an overview of the features of JMPL, its standard library fun
 For any function that takes at least one argument, you can assume it will return null when given any wrong type arguments.
 
 ## Core
-Core is a module that is imported implicitly at the start of any program being ran.
+Core is a module that is imported implicitly at the start of any program being run.
 
 ### General Purpose
 | Function | Description |
