@@ -27,7 +27,7 @@ Core is a module that is imported implicitly at the start of any program being r
 | Function | Description |
 |----------|-------------|
 | type(x) | Returns the type of a value as a string. <br> This can be: BOOL, NULL, NUMBER, FUNCTION, NATIVE, SET, TUPLE, CHAR, or STRING. |
-| toNum(x) | Casts a valid value to a number. Can cast bools, numbers, chars, and strings. All other values return null. Invalid strings will return 0, but 
+| toNum(x) | Casts a valid value to a number. Can cast bools, numbers, chars, and strings. All other values return null. Invalid strings will return 0, but
 strings starting with a valid number will be converted to that number. |
 | toStr(x) | Casts a value to a string. |
 | toChar(x) | Casts an integer to a character. |
